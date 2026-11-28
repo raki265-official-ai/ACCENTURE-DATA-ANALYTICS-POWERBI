@@ -12,6 +12,17 @@
 
 ---
 
+
+## 🎥 Project Presentation Video
+
+Watch the complete Accenture India HR & Workforce Analytics Dashboard presentation on YouTube.
+
+[![Watch Project Presentation](https://img.youtube.com/vi/fpmZrc-TrsU/hqdefault.jpg)](https://youtu.be/fpmZrc-TrsU)
+
+[▶ Watch Full Presentation on YouTube](https://youtu.be/fpmZrc-TrsU)
+
+---
+
 ## 📌 Project Overview
 
 The Accenture India HR & Workforce Analytics Dashboard is an end-to-end Business Intelligence project developed using Microsoft Power BI to analyze workforce distribution, employee attrition, compensation, performance, promotions, training, and recruitment activities.
